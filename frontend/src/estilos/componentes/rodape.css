@@ -46,6 +46,18 @@
   text-decoration: none;
 }
 
-.rodape-colunas a:hover {
-  text-decoration: underline;
+.rodape-colunas nav {
+  align-items: flex-start;
+}
+
+.rodape-colunas a {
+  margin: 0 -14px;
+  padding: 8px 14px;
+  border-radius: 999px;
+}
+
+@media (hover: hover) {
+  .rodape-colunas a:hover {
+    background: color-mix(in srgb, var(--creme) 16%, transparent);
+  }
 }

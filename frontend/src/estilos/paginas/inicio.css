@@ -1,7 +1,7 @@
 .abertura {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(480px, 100%), 1fr));
-  min-height: 620px;
+  min-height: 520px;
   overflow: hidden;
   background: var(--abertura);
   color: var(--creme);
@@ -12,19 +12,19 @@
   flex-direction: column;
   align-items: flex-start;
   justify-content: center;
-  gap: 28px;
+  gap: 22px;
   padding: 72px 32px 72px max(32px, calc((100vw - 1176px) / 2));
 }
 
 .abertura h1 {
-  font: 700 clamp(48px, 6.6vw, 92px) / 1.02 var(--titulos);
+  font: 700 clamp(42px, 5vw, 64px) / 1.08 var(--titulos);
   letter-spacing: -0.015em;
   text-wrap: balance;
 }
 
 .abertura p {
-  max-width: 470px;
-  font-size: 20px;
+  max-width: 430px;
+  font-size: 18px;
   line-height: 1.5;
 }
 
@@ -48,11 +48,11 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  gap: 12px 40px;
+  gap: 12px clamp(28px, 3.8vw, 48px);
   max-width: 1240px;
   margin: 0 auto;
   padding: 72px 32px;
-  font: italic 500 clamp(36px, 4.6vw, 60px) / 1.2 var(--titulos);
+  font: italic 500 clamp(34px, 3.9vw, 50px) / 1.2 var(--titulos);
 }
 
 .categorias a {

@@ -1,0 +1,88 @@
+.historia {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr));
+  align-items: center;
+  gap: 48px 72px;
+}
+
+.historia-texto {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.historia-texto p {
+  max-width: 520px;
+}
+
+.historia-texto .historia-destaque {
+  font-size: 20px;
+}
+
+.historia-arte {
+  position: relative;
+  height: clamp(300px, 38vw, 480px);
+  overflow: hidden;
+  border-radius: 24px;
+  background: var(--abertura);
+}
+
+.historia-arte img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 88%;
+  height: 88%;
+  transform: translate(-50%, -50%);
+}
+
+.jeito {
+  background: var(--painel);
+}
+
+.jeito-dentro {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 80px 32px;
+}
+
+.jeito .titulo-2 {
+  color: var(--texto);
+}
+
+.jeito dl > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 48px;
+  padding: 24px 0;
+  border-top: 1.5px dashed var(--risco);
+}
+
+.jeito dl > div:last-child {
+  border-bottom: 1.5px dashed var(--risco);
+}
+
+.jeito dt {
+  flex: 0 0 260px;
+  font: 700 24px/1.3 var(--titulos);
+}
+
+.jeito dd {
+  flex: 1 1 280px;
+  max-width: 540px;
+}
+
+.jeito-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 28px;
+}
+
+.jeito-acoes .link {
+  align-self: center;
+}

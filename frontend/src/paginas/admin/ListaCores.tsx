@@ -90,7 +90,7 @@ export function ListaCores({ cores, recarregar }: Props) {
               peso={3}
               required
             />
-            <Campo rotulo="Tom" name="hex" type="color" defaultValue={editando?.hex ?? '#b84a32'} base={100} />
+            <Campo rotulo="Tom" name="hex" type="color" defaultValue={editando?.hex ?? '#7a5238'} base={100} />
           </div>
           <div className="painel-acoes">
             <button type="submit" className="botao" disabled={salvando}>

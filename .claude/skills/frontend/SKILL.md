@@ -5,36 +5,37 @@ description: Padrão visual da loja ponto.demae - cores, tipografia, espaçament
 
 # Estilo do site ponto.demae
 
-O site parece feito à mão: fundo creme, terracota fechado, títulos com serifa e linhas tracejadas que lembram costura. Há poucos elementos, grandes e com bastante respiro.
+O site parece feito à mão: fundo creme, tons de bege e marrom, títulos com serifa e linhas tracejadas que lembram costura. Há poucos elementos, grandes e com bastante respiro.
 
 Antes de criar algo, procure um componente pronto em `frontend/src/componentes/` e uma classe pronta em `frontend/src/estilos/`. Se este guia e o CSS divergirem, vale o CSS; atualize o guia.
 
 ## Cores
 
-Use sempre as variáveis de `temas.css`, nunca hex direto no componente ou nos outros arquivos de CSS.
+Use sempre as variáveis de `cores.css`, nunca hex direto no componente ou nos outros arquivos de CSS.
 
-| Variável | Claro | Escuro | Uso |
-| --- | --- | --- | --- |
-| `--fundo` | `#f8f3ec` | `#261713` | Fundo da página |
-| `--texto` | `#52342a` | `#f8f3ec` | Texto corrido |
-| `--acento` | `#8a3422` | `#e09a88` | Títulos, links, contornos tracejados, item selecionado |
-| `--terracota` | `#8a3422` | `#b84a32` | Fundo de botão e filtro ativo, com texto `--creme` |
-| `--terracota-hover` | `#742a1b` | `#a33f29` | Botão com o mouse em cima |
-| `--abertura` | `#8a3422` | `#8a3422` | Faixa de abertura |
-| `--creme` | `#f8f3ec` | `#f8f3ec` | Texto sobre terracota, abertura e rodapé |
-| `--painel` | `#e4d5c2` | `#3a2620` | Caixas e seções de destaque |
-| `--rodape` | `#52342a` | `#1a0f0c` | Rodapé |
-| `--campo` | `#fffdf9` | `#33211b` | Fundo de campo de formulário |
-| `--marcado` | `#f6e3d8` | `#4a2a20` | Fundo da opção escolhida |
-| `--borda` | `#a67f68` | `#a67f68` | Contorno de campos e controles |
-| `--linha` | `#d9bfa4` | `#6b4a3d` | Divisórias decorativas |
-| `--risco` | `#52342a` | `#a67f68` | Divisória dentro de `--painel` |
-| `--foto-areia`, `--foto-rose`, `--foto-rosa` | | | Fundo das fotos, pelas classes `fundo-*` |
+| Variável | Cor | Uso |
+| --- | --- | --- |
+| `--fundo` | `#f8f3ec` | Fundo da página |
+| `--texto` | `#4a3428` | Texto corrido |
+| `--acento` | `#7a5238` | Títulos, links, contornos tracejados, item selecionado |
+| `--botao` | `#6b4733` | Fundo de botão e filtro ativo, com texto `--creme` |
+| `--botao-hover` | `#573828` | Botão com o mouse em cima |
+| `--abertura` | `#6b4733` | Faixa de abertura |
+| `--creme` | `#f8f3ec` | Texto sobre botão, abertura e rodapé |
+| `--painel` | `#e4d5c2` | Caixas e seções de destaque |
+| `--rodape` | `#432e23` | Rodapé |
+| `--campo` | `#fffdf9` | Fundo de campo de formulário |
+| `--marcado` | `#efe2d0` | Fundo da opção escolhida |
+| `--borda` | `#a08468` | Contorno de campos e controles |
+| `--linha` | `#d9bfa4` | Divisórias decorativas |
+| `--risco` | `#4a3428` | Divisória dentro de `--painel` |
+| `--foto-areia`, `--foto-rose`, `--foto-rosa` | | Fundo das fotos, pelas classes `fundo-*` |
 
-- **Não volte o laranja `#b84a32` ao tema claro.** A dona da loja pediu para tirá-lo. Ele continua no tema escuro, nos desenhos e na cor de fio "Terracota" do catálogo.
-- `--terracota` é cor de fundo. Para texto ou contorno sobre o fundo da página, use `--acento`: no tema escuro, terracota sobre o fundo não tem contraste suficiente para texto.
+- **Nada alaranjado.** A dona da loja prefere bege e marrom, e pediu para tirar o terracota da interface, dos desenhos e do logo. Laranja, salmão e rosa só aparecem como cor de fio, na escolha de cor da peça.
+- `--botao` é cor de fundo. Para texto ou contorno sobre o fundo da página, use `--acento`.
+- **Sem modo escuro.** A dona da loja tirou porque não combina com a marca.
 - `--linha` é clara demais para ser o único contorno de algo clicável. Use `--borda` ou `--acento`.
-- Cor nova só se nenhuma acima servir. Fica na família creme, areia, terracota e cacau, e entra nos dois temas. Não use cinza neutro, azul nem preto puro.
+- Cor nova só se nenhuma acima servir. Fica na família creme, bege, caramelo e marrom. Não use cinza neutro, azul nem preto puro.
 - As cores dos fios vêm da API e são cadastradas no painel. São dados do produto, não cores da interface.
 
 ## Tipografia
@@ -45,7 +46,7 @@ Use sempre as variáveis de `temas.css`, nunca hex direto no componente ou nos o
 
 | Papel | Tamanho |
 | --- | --- |
-| Título da abertura | `clamp(48px, 6.6vw, 92px)` |
+| Título da abertura | `clamp(42px, 5vw, 64px)` |
 | `h1` de página: `.titulo-1` | `clamp(42px, 5vw, 64px)` |
 | `h2` de seção: `.titulo-2` | `clamp(36px, 3.6vw, 46px)` |
 | Título de caixa ou grupo de formulário | 28px |
@@ -79,6 +80,7 @@ Use `gap` no contêiner flex ou grid, em vez de margens entre irmãos.
 
 - **Cantos:** 999px em botões, filtros e quantidade; 24px em caixas; 18px em fotos e opções; 14px em campos.
 - **Costura:** `1.5px dashed` em divisórias, filtros e na linha interna do botão. É a marca visual do site. Campos usam `1.5px solid var(--borda)`.
+- **Mouse em cima:** links do topo e do rodapé ganham um fundo claro em pílula (`--marcado` no topo, `--creme` a 16% no rodapé), sem deslocar os vizinhos. Fica em `@media (hover: hover)`, para não grudar no toque.
 - **Correntinha:** `<div className="corrente" />` separa grandes partes da página. Já aparece sob o topo, exceto na inicial. Use no máximo uma por página além dessa.
 - **Sem** sombras de profundidade, gradientes ou animações decorativas. `box-shadow` serve só para o anel de item selecionado.
 - **Ícones:** SVG em linha, traço 1.8, pontas arredondadas, `currentColor`. Use `Icone`; desenho novo entra na lista de `Icone.tsx`. Não use emoji nem biblioteca de ícones.
@@ -88,9 +90,9 @@ Use `gap` no contêiner flex ou grid, em vez de margens entre irmãos.
 | Precisa de | Use |
 | --- | --- |
 | Ação principal | `.botao`, uma por área |
-| Botão sobre terracota | `.botao .botao-claro` |
+| Botão sobre fundo marrom | `.botao .botao-claro` |
 | Ação secundária | `.link`, em `<Link>` ou `<button>` |
-| Página comum | `<main className="bloco">` |
+| Página comum | `<main className="bloco">`, como rota dentro de `Estrutura`, que já traz topo e rodapé |
 | Título com link ao lado | `.bloco-titulo` |
 | Vitrine | `.grade` com `CartaoProduto` |
 | Foto de peça | `ImagemProduto`, nunca `<img>` direto |
@@ -117,12 +119,12 @@ O painel (`paginas/admin`) usa as mesmas peças e cores da loja. O CSS só dele 
 
 ## Celular
 
-Prefira layouts que quebram sozinhos: `flex-wrap`, `clamp()` e `repeat(auto-fit, minmax(min(460px, 100%), 1fr))`. O `min(..., 100%)` evita rolagem lateral. Só há um `@media`, no topo, em 719px; se outro for inevitável, use o mesmo valor. Alvos de toque novos têm pelo menos 44px.
+Prefira layouts que quebram sozinhos: `flex-wrap`, `clamp()` e `repeat(auto-fit, minmax(min(460px, 100%), 1fr))`. O `min(..., 100%)` evita rolagem lateral. Só há um `@media` de largura, no topo, em 859px; se outro for inevitável, use o mesmo valor. Alvos de toque novos têm pelo menos 44px.
 
 ## Acessibilidade
 
 - Não remova o contorno de foco. Sobre fundo escuro fixo, como no rodapé, troque a cor dele para `--creme`.
-- Texto precisa de contraste 4,5:1, e contorno de controle, 3:1, nos dois temas.
+- Texto precisa de contraste 4,5:1, e contorno de controle, 3:1.
 - Botão que seleciona algo usa `aria-pressed`, e o CSS se apoia nesse atributo, não em uma classe extra.
 - Botão só com ícone ou cor tem `aria-label`; grupo de botões tem `role="group"` com `aria-label`.
 - Imagem decorativa tem `alt=""`. Erro de formulário tem `role="alert"`. Todo campo tem `<label>`.
@@ -139,5 +141,5 @@ Prefira layouts que quebram sozinhos: `flex-wrap`, `clamp()` e `repeat(auto-fit,
 ## Antes de terminar
 
 1. Rode `npm run build` na raiz.
-2. Veja a mudança nos temas claro e escuro, em largura de celular (cerca de 375px) e de computador. Se não der para abrir o navegador, diga isso na resposta.
+2. Veja a mudança em largura de celular (cerca de 375px) e de computador. Se não der para abrir o navegador, diga isso na resposta.
 3. Procure hex solto no CSS novo.

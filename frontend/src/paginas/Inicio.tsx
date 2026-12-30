@@ -12,7 +12,7 @@ export function Inicio() {
       <section className="abertura">
         <div className="abertura-texto">
           <h1>Crochê com ponto de mãe</h1>
-          <p>Peças feitas à mão, uma de cada vez, para vestir, presentear e deixar a casa com cara de casa.</p>
+          <p>Peças únicas feitas à mão, uma de cada vez, para vestir, presentear e deixar a casa com cara de casa.</p>
           <Link to="/loja" className="botao botao-claro">
             Ver as peças
           </Link>
@@ -24,9 +24,9 @@ export function Inicio() {
 
       <section className="bloco">
         <div className="bloco-titulo">
-          <h2 className="titulo-2">Saindo da agulha</h2>
+          <h2 className="titulo-2">O que sai da agulha:</h2>
           <Link to="/loja" className="link">
-            Ver a loja toda
+            Ver a loja completa
           </Link>
         </div>
         <div className="grade">

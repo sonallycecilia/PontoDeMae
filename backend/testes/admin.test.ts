@@ -86,11 +86,11 @@ test('cor sem fio some de todas as peças da loja e volta depois', async () => {
     (await app.inject('/api/catalogo')).json().produtos.filter((p: { cores: { id: string }[] }) =>
       p.cores.some((c) => c.id === 'rosa'),
     ).length
-  assert.equal(await temRosa(), 8)
+  assert.equal(await temRosa(), catalogo.produtos.length)
   assert.equal((await pedir('PUT', '/cores/rosa', { ...cor, disponivel: false })).statusCode, 200)
   assert.equal(await temRosa(), 0)
   await pedir('PUT', '/cores/rosa', { ...cor, disponivel: true })
-  assert.equal(await temRosa(), 8)
+  assert.equal(await temRosa(), catalogo.produtos.length)
   assert.equal((await pedir('PUT', '/cores/nenhuma', { ...cor, disponivel: true })).statusCode, 404)
 })
 

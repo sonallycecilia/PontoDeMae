@@ -1,0 +1,24 @@
+:root {
+  color-scheme: only light; /* o navegador não escurece a página sozinho */
+  --fundo: #f8f3ec;
+  --texto: #4a3428;
+  --acento: #7a5238;
+  --abertura: #6b4733;
+  --botao: #6b4733;
+  --botao-hover: #573828;
+  --painel: #e4d5c2;
+  --rodape: #432e23;
+  --linha: #d9bfa4;
+  --borda: #a08468;
+  --risco: #4a3428;
+  --campo: #fffdf9;
+  --marcado: #efe2d0;
+  --foto-areia: #e4d5c2;
+  --foto-rose: #efe4d6;
+  --foto-rosa: #cbb092;
+  --corrente: url('../assets/corrente-marrom.svg');
+  --creme: #f8f3ec;
+
+  --titulos: 'Playfair Display', Georgia, serif;
+  --textos: 'Hanken Grotesk', Arial, sans-serif;
+}

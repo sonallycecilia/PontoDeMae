@@ -21,7 +21,7 @@
   padding: 22px 34px;
   border: 0;
   border-radius: 999px;
-  background: var(--terracota);
+  background: var(--botao);
   color: var(--creme);
   font-size: 18px;
   font-weight: 600;
@@ -40,7 +40,7 @@
 }
 
 .botao:hover {
-  background: var(--terracota-hover);
+  background: var(--botao-hover);
 }
 
 .botao:disabled {
@@ -49,7 +49,7 @@
 
 .botao-claro {
   background: var(--creme);
-  color: var(--terracota);
+  color: var(--botao);
 }
 
 .botao-claro:hover {

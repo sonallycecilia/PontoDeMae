@@ -15,7 +15,7 @@
 }
 
 .filtro[aria-pressed='true'] {
-  border-color: var(--terracota);
-  background: var(--terracota);
+  border-color: var(--botao);
+  background: var(--botao);
   color: var(--creme);
 }

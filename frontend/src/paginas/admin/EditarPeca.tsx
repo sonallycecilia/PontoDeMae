@@ -8,7 +8,7 @@ import { mensagemDe, salvarPeca, type CatalogoPainel, type DadosPeca, type PecaP
 const desenhos = [
   { id: 'amigurumi.svg', nome: 'Amigurumi' },
   { id: 'bolsa.svg', nome: 'Bolsa' },
-  { id: 'cesto.svg', nome: 'Cesto' },
+  { id: 'cesto.svg', nome: 'Cestos' },
   { id: 'flor.svg', nome: 'Flor' },
   { id: 'mantinha.svg', nome: 'Mantinha' },
   { id: 'porta-copos.svg', nome: 'Porta-copos' },
@@ -17,8 +17,8 @@ const desenhos = [
 ]
 const fundos = [
   { id: 'areia', nome: 'Areia' },
-  { id: 'rose', nome: 'Rosé claro' },
-  { id: 'rosa', nome: 'Rosa' },
+  { id: 'rose', nome: 'Creme' },
+  { id: 'rosa', nome: 'Caramelo' },
 ]
 
 interface Props {

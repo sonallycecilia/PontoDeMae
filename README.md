@@ -6,7 +6,7 @@ No site, o cliente conhece as peças, filtra por categoria, escolhe a cor do fio
 
 A dona da loja tem um painel próprio, onde cadastra peças, muda preços e prazos e marca quais cores de fio estão disponíveis. O que ela muda aparece na loja, sem mexer em código.
 
-O site funciona no celular e no computador, com tema claro e escuro.
+O site funciona no celular e no computador.
 
 > **Em construção:** a loja ainda não recebe pedidos nem pagamentos. O próximo passo é o pedido pelo WhatsApp.
 
@@ -40,8 +40,9 @@ No computador não precisa instalar banco: a API usa um PostgreSQL embutido, sal
 | Peças, preços e cores | Painel, em `/#/admin` |
 | Fotos das peças | `frontend/public/produtos/` |
 | WhatsApp, e-mail e Instagram | `frontend/src/config.ts` |
-| Cores dos temas claro e escuro | `frontend/src/estilos/temas.css` |
+| Cores do site | `frontend/src/estilos/cores.css` |
 | Textos da página inicial | `frontend/src/paginas/Inicio.tsx` |
+| Textos da página "Conheça a marca" | `frontend/src/paginas/Marca.tsx` |
 
 ## Painel
 

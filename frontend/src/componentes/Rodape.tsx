@@ -16,6 +16,7 @@ export function Rodape() {
             <Link to="/" state={{ secao: 'encomenda' }}>
               Sob encomenda
             </Link>
+            <Link to="/marca">Conheça a marca</Link>
             <Link to="/sacola">Sacola</Link>
           </nav>
           <div>

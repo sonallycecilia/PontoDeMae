@@ -1,7 +1,7 @@
 .topo {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
+  align-items: baseline; /* o menu se apoia na mesma linha do nome */
   justify-content: space-between;
   gap: 8px 32px;
   max-width: 1240px;
@@ -10,12 +10,16 @@
 }
 
 .marca {
-  display: flex;
-  align-items: center;
-  gap: 14px;
+  white-space: nowrap;
   color: var(--acento);
   font: 700 28px/1 var(--titulos);
   text-decoration: none;
+}
+
+.marca img {
+  display: inline-block;
+  margin-right: 14px;
+  vertical-align: middle;
 }
 
 .topo-menu {
@@ -27,14 +31,25 @@
   font-weight: 500;
 }
 
+.topo-sobre {
+  margin-left: 0;
+}
+
 .topo-menu a {
-  padding: 10px 0;
+  /* metade do espaço entre os itens: o fundo do hover não encosta no vizinho nem desloca o menu */
+  --folga: clamp(6px, 1.1vw, 14px);
+  margin: 0 calc(-1 * var(--folga));
+  padding: 10px var(--folga);
+  border-radius: 999px;
   color: var(--texto);
   text-decoration: none;
 }
 
-.topo-menu a:hover {
-  color: var(--acento);
+@media (hover: hover) {
+  .topo-menu a:hover {
+    background: var(--marcado);
+    color: var(--acento);
+  }
 }
 
 .topo-sacola {
@@ -43,21 +58,14 @@
   gap: 8px;
 }
 
-.botao-tema {
-  display: grid;
-  place-items: center;
-  width: 46px;
-  height: 46px;
-  padding: 0;
-  border: 1.5px dashed var(--acento);
-  border-radius: 50%;
-  background: none;
-  color: var(--acento);
-}
-
-@media (max-width: 719px) {
+@media (max-width: 859px) {
   .topo-menu {
-    order: 3;
+    order: 3; /* no painel, o botão Sair fica ao lado do nome */
     width: 100%;
+  }
+
+  /* no celular, a loja e a sacola vêm primeiro */
+  .topo-sobre {
+    order: 4;
   }
 }

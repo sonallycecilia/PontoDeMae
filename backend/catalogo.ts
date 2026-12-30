@@ -7,6 +7,7 @@ const categorias = [
   { id: 'amigurumis', nome: 'Amigurumis' },
   { id: 'bolsas', nome: 'Bolsas' },
   { id: 'casa', nome: 'Casa' },
+  { id: 'cestos', nome: 'Cestos' },
   { id: 'bebe', nome: 'Bebê' },
   { id: 'inverno', nome: 'Inverno' },
 ] as const
@@ -127,9 +128,9 @@ const produtos: Peca[] = [
     detalhes: detalhesPendentes,
   },
   {
-    id: 'cesto-com-alcas',
-    nome: 'Cesto com alças',
-    categoria: 'casa',
+    id: 'cesto',
+    nome: 'Cestos',
+    categoria: 'cestos',
     preco: null,
     descricao: '[DESCRIÇÃO DA PEÇA]',
     cores: todasAsCores,

@@ -57,7 +57,7 @@ Antes de mudar qualquer coisa visível no site, use a skill `frontend` (`.claude
 
 - Tudo em português: nomes, comentários, textos e commits.
 - Dinheiro em centavos inteiros. Banco muda só por migração; migração já publicada não é editada.
-- Mudança na API vem com teste. Mudança visual segue a skill `frontend` e é vista nos dois temas e no celular.
+- Mudança na API vem com teste. Mudança visual segue a skill `frontend` e é vista no computador e no celular.
 
 ### Commits
 
@@ -88,13 +88,14 @@ O gancho está em `.githooks/pre-commit`. Em um clone novo, ative com `git confi
 
 - **Hospedagem estática:** `HashRouter` e `base: './'` no Vite permitem publicar em subpasta (GitHub Pages). Arquivos de `public/` devem ser montados com `import.meta.env.BASE_URL`, como em `ImagemProduto`, nunca com `/` fixo no código.
 - **Catálogo:** `ProvedorCatalogo` busca `/api/catalogo` e só mostra a loja quando ele chega; as páginas usam `useCatalogo`. No computador, o Vite repassa `/api` para a API; publicado, o endereço vem de `VITE_API_URL`. A sacola guarda só `produtoId`, `cor` e `quantidade`; nome e preço são sempre buscados no catálogo.
+- **Topo e rodapé:** `componentes/Estrutura.tsx` monta os dois em volta de toda página da loja. Página nova entra como rota dentro dela, em `App.tsx`, e não repete topo nem rodapé.
 - **Painel:** `src/paginas/admin`, em `/#/admin`, carregado à parte e fora de `ProvedorCatalogo`. As chamadas ficam em `src/servicos/admin.ts`.
 - **Preço indefinido:** `precoCentavos: null` significa "a definir". Uma peça sem preço torna o subtotal inteiro `null`, e `formatarPreco` trata esse caso.
 - **Textos entre colchetes** (`[FIO USADO]`, `[SEU NÚMERO]`) são pendências da dona da loja. Não invente valores para eles.
 - **Sacola:** contexto em `src/contextos/Sacola.tsx`, salvo no `localStorage`. Ao carregar, descarta itens que saíram do catálogo.
-- **Tema:** a chave `ponto-demae:tema` é lida em dois lugares, no script do `index.html` (evita piscar) e em `src/contextos/Tema.tsx`. Mude os dois juntos.
+- **Sem modo escuro:** a dona da loja tirou porque não combina com a marca. Não recrie.
 - **Rolagem:** links para seções usam `state={{ secao: 'id' }}`, porque o `#` da URL já é do roteador. `Rolagem`, em `App.tsx`, faz a rolagem; `state.manterRolagem` a impede.
-- **Estilos:** CSS puro em `src/estilos/`: `temas`, `base` e `layout`, depois `componentes/` (reutilizáveis) e `paginas/` (de uma página só). A ordem dos imports em `index.css` importa. As cores são variáveis em `temas.css`, com um bloco por tema. A correntinha decorativa é a exceção: a cor está dentro dos SVGs `src/assets/corrente-*.svg`.
+- **Estilos:** CSS puro em `src/estilos/`: `cores`, `base` e `layout`, depois `componentes/` (reutilizáveis) e `paginas/` (de uma página só). A ordem dos imports em `index.css` importa. As cores são variáveis em `cores.css`. A correntinha decorativa é a exceção: a cor está dentro dos SVGs `src/assets/corrente-*.svg`.
 
 ## Ligação com o backend
 
