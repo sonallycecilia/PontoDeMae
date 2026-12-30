@@ -1,0 +1,2 @@
+# O Git do Windows não roda o gancho com fim de linha CRLF
+.githooks/* text eol=lf

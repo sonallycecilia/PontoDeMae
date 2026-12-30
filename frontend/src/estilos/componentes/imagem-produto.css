@@ -1,0 +1,29 @@
+.imagem-produto {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 18px;
+}
+
+.fundo-areia {
+  background: var(--foto-areia);
+}
+
+.fundo-rose {
+  background: var(--foto-rose);
+}
+
+.fundo-rosa {
+  background: var(--foto-rosa);
+}
+
+.imagem-produto .desenho {
+  width: 76%;
+}
+
+.imagem-produto .foto {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+}

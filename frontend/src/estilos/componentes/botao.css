@@ -1,0 +1,57 @@
+.link {
+  align-self: flex-start;
+  display: inline-block;
+  padding: 10px 0;
+  border: 0;
+  background: none;
+  color: var(--acento);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.link:hover {
+  color: var(--texto);
+}
+
+/* Botão com costura: a linha tracejada fica no ::after */
+.botao {
+  position: relative;
+  display: inline-block;
+  padding: 22px 34px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--terracota);
+  color: var(--creme);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1;
+  text-align: center;
+  text-decoration: none;
+}
+
+.botao::after {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  border: 1.5px dashed currentColor;
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.botao:hover {
+  background: var(--terracota-hover);
+}
+
+.botao:disabled {
+  opacity: 0.7;
+}
+
+.botao-claro {
+  background: var(--creme);
+  color: var(--terracota);
+}
+
+.botao-claro:hover {
+  background: #fff;
+}

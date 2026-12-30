@@ -1,0 +1,3 @@
+# Senhas e banco local nunca vão para o Git
+.env
+.dados

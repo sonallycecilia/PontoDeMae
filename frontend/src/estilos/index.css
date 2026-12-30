@@ -1,0 +1,25 @@
+/* A ordem importa: cada grupo pode sobrescrever os anteriores */
+@import './temas.css';
+@import './base.css';
+@import './layout.css';
+
+/* Reutilizáveis */
+@import './componentes/botao.css';
+@import './componentes/cartao-produto.css';
+@import './componentes/filtro.css';
+@import './componentes/formulario.css';
+@import './componentes/galeria.css';
+@import './componentes/imagem-produto.css';
+@import './componentes/mensagem.css';
+@import './componentes/quantidade.css';
+@import './componentes/resumo.css';
+@import './componentes/rodape.css';
+@import './componentes/seletor-cor.css';
+@import './componentes/topo.css';
+
+/* Só de uma página */
+@import './paginas/inicio.css';
+@import './paginas/loja.css';
+@import './paginas/painel.css';
+@import './paginas/produto.css';
+@import './paginas/sacola.css';

@@ -1,0 +1,48 @@
+/* ---------- Temas ---------- */
+:root {
+  color-scheme: light;
+  --fundo: #f8f3ec;
+  --texto: #52342a;
+  --acento: #8a3422;
+  --abertura: #8a3422;
+  --terracota: #8a3422;
+  --terracota-hover: #742a1b;
+  --painel: #e4d5c2;
+  --rodape: #52342a;
+  --linha: #d9bfa4;
+  --borda: #a67f68;
+  --risco: #52342a;
+  --campo: #fffdf9;
+  --marcado: #f6e3d8;
+  --foto-areia: #e4d5c2;
+  --foto-rose: #f0dcd0;
+  --foto-rosa: #d98c7b;
+  --corrente: url('../assets/corrente-terracota.svg');
+
+  /* Iguais nos dois temas */
+  --creme: #f8f3ec;
+
+  --titulos: 'Playfair Display', Georgia, serif;
+  --textos: 'Hanken Grotesk', Arial, sans-serif;
+}
+
+:root[data-tema='escuro'] {
+  color-scheme: dark;
+  --fundo: #261713;
+  --texto: #f8f3ec;
+  --acento: #e09a88;
+  --abertura: #8a3422;
+  --terracota: #b84a32;
+  --terracota-hover: #a33f29;
+  --painel: #3a2620;
+  --rodape: #1a0f0c;
+  --linha: #6b4a3d;
+  --risco: #a67f68;
+  --campo: #33211b;
+  --marcado: #4a2a20;
+  --foto-areia: #c9b69f;
+  --foto-rose: #d9bfb0;
+  --foto-rosa: #c98270;
+  --corrente: url('../assets/corrente-areia.svg');
+}
+

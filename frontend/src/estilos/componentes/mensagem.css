@@ -1,0 +1,12 @@
+.mensagem {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 40px 0 80px;
+}
+
+.mensagem p {
+  max-width: 540px;
+  font-size: 20px;
+}

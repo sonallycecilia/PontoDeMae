@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Peças de crochê feitas à mão, uma de cada vez." />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <title>ponto.demae</title>
+    <script>
+      // Aplica o tema antes da primeira pintura, para a página não piscar
+      ;(function () {
+        var tema = null
+        try { tema = localStorage.getItem('ponto-demae:tema') } catch (e) {}
+        if (tema !== 'claro' && tema !== 'escuro')
+          tema = matchMedia('(prefers-color-scheme: dark)').matches ? 'escuro' : 'claro'
+        document.documentElement.dataset.tema = tema
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

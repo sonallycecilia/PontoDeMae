@@ -1,0 +1,60 @@
+.produto {
+  gap: 24px;
+  padding-top: 40px;
+}
+
+.produto-colunas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr));
+  align-items: start;
+  gap: 48px 72px;
+}
+
+.produto-info {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.produto-preco {
+  margin-top: 12px;
+  font-size: 26px;
+  font-weight: 500;
+}
+
+.produto-descricao {
+  max-width: 480px;
+  font-size: 19px;
+}
+
+.produto-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.produto-acoes .botao {
+  flex: 1 1 240px;
+}
+
+.produto dl {
+  margin-top: 8px;
+  border-bottom: 1.5px dashed var(--linha);
+}
+
+.produto dl > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 24px;
+  padding: 14px 0;
+  border-top: 1.5px dashed var(--linha);
+}
+
+.produto dt {
+  flex: 0 0 110px;
+}
+
+.produto dd {
+  flex: 1 1 240px;
+}

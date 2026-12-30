@@ -1,0 +1,70 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--texto);
+  font: 400 17px/1.55 var(--textos);
+}
+
+h1,
+h2,
+p,
+dl,
+dd,
+ol,
+fieldset {
+  margin: 0;
+}
+
+img {
+  display: block;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: default;
+}
+
+strong,
+dt {
+  font-weight: 600;
+}
+
+:is(a, button, input, select, textarea):focus-visible {
+  outline: 3px solid var(--texto);
+  outline-offset: 3px;
+}
+
+.titulo-1,
+.titulo-2 {
+  font-family: var(--titulos);
+  font-weight: 700;
+  color: var(--acento);
+  text-wrap: balance;
+}
+
+.titulo-1 {
+  font-size: clamp(42px, 5vw, 64px);
+  line-height: 1.05;
+}
+
+.titulo-2 {
+  font-size: clamp(36px, 3.6vw, 46px);
+  line-height: 1.1;
+}

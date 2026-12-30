@@ -1,0 +1,21 @@
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.filtro {
+  min-height: 46px;
+  padding: 0 22px;
+  border: 1.5px dashed var(--acento);
+  border-radius: 999px;
+  background: none;
+  color: var(--acento);
+  font-weight: 600;
+}
+
+.filtro[aria-pressed='true'] {
+  border-color: var(--terracota);
+  background: var(--terracota);
+  color: var(--creme);
+}

@@ -1,0 +1,2 @@
+#!/bin/sh
+exec node seguranca/commit.mjs conferir

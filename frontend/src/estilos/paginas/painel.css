@@ -1,0 +1,89 @@
+.painel-acesso {
+  max-width: 540px;
+}
+
+.painel-estreito {
+  width: 100%;
+  max-width: 860px;
+}
+
+.painel-sair {
+  align-self: center;
+}
+
+.painel-erro {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 24px 32px 0;
+}
+
+.painel-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 28px;
+}
+
+.painel-acoes .link {
+  align-self: center;
+}
+
+fieldset .painel-acoes {
+  margin-top: 24px;
+}
+
+.topo-menu a[aria-current='page'] {
+  color: var(--acento);
+  text-decoration: underline dashed 1.5px;
+  text-underline-offset: 8px;
+}
+
+.linha-painel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+  padding: 24px 0;
+  border-top: 1.5px dashed var(--linha);
+}
+
+.linha-painel .imagem-produto {
+  width: 96px;
+  height: 96px;
+}
+
+.linha-painel-texto {
+  flex: 1 1 200px;
+}
+
+.linha-painel h2 {
+  font: 700 24px/1.25 var(--titulos);
+}
+
+.linha-painel .link {
+  align-self: center;
+}
+
+.linha-painel-aviso {
+  color: var(--acento);
+  font-weight: 600;
+}
+
+.cor-painel {
+  display: flex;
+  flex: 1 1 min(340px, 100%);
+  align-items: center;
+  gap: 16px;
+}
+
+.cor-painel .link {
+  align-self: center;
+}
+
+.amostra {
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border: 1.5px solid var(--borda);
+  border-radius: 50%;
+}

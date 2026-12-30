@@ -1,0 +1,51 @@
+.rodape {
+  background: var(--rodape);
+  color: var(--creme);
+}
+
+.rodape :focus-visible {
+  outline-color: var(--creme);
+}
+
+.rodape-dentro {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px 64px;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 64px 32px;
+}
+
+.rodape-marca {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.rodape-marca p {
+  max-width: 220px;
+  font: 700 24px/1.3 var(--titulos);
+}
+
+.rodape-colunas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px 72px;
+}
+
+.rodape-colunas > * {
+  display: flex;
+  flex-direction: column;
+}
+
+.rodape-colunas :is(a, span) {
+  padding: 8px 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.rodape-colunas a:hover {
+  text-decoration: underline;
+}

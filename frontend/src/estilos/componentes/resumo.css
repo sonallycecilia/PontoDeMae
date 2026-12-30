@@ -1,0 +1,31 @@
+.resumo {
+  display: flex;
+  flex: 1 1 340px;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+  padding: 36px 32px;
+  border-radius: 24px;
+  background: var(--painel);
+}
+
+.resumo h2 {
+  font: 700 28px/1.2 var(--titulos);
+}
+
+.resumo p:not(.erro) {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.resumo .resumo-total {
+  padding-top: 18px;
+  border-top: 1.5px dashed var(--risco);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.resumo .botao {
+  margin-top: 12px;
+}

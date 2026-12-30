@@ -1,0 +1,25 @@
+.galeria > .imagem-produto {
+  aspect-ratio: 1;
+}
+
+.galeria-miniaturas {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.galeria-miniaturas button {
+  padding: 0;
+  border: 0;
+  border-radius: 18px;
+  background: none;
+}
+
+.galeria-miniaturas button[aria-pressed='true'] {
+  box-shadow: 0 0 0 3px var(--fundo), 0 0 0 5px var(--acento);
+}
+
+.galeria-miniaturas .imagem-produto {
+  aspect-ratio: 1;
+}

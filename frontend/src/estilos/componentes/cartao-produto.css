@@ -1,0 +1,24 @@
+.cartao {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--texto);
+  text-decoration: none;
+}
+
+.cartao .imagem-produto {
+  aspect-ratio: 4 / 5;
+  margin-bottom: 8px;
+}
+
+.cartao-nome {
+  font: 700 23px/1.25 var(--titulos);
+}
+
+.cartao:hover .cartao-nome {
+  color: var(--acento);
+}
+
+.cartao-preco {
+  font-weight: 500;
+}

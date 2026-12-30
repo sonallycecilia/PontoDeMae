@@ -1,0 +1,63 @@
+.topo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 32px;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 14px clamp(20px, 2.4vw, 32px);
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--acento);
+  font: 700 28px/1 var(--titulos);
+  text-decoration: none;
+}
+
+.topo-menu {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px clamp(12px, 2.2vw, 28px);
+  margin-left: auto;
+  font-weight: 500;
+}
+
+.topo-menu a {
+  padding: 10px 0;
+  color: var(--texto);
+  text-decoration: none;
+}
+
+.topo-menu a:hover {
+  color: var(--acento);
+}
+
+.topo-sacola {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.botao-tema {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  border: 1.5px dashed var(--acento);
+  border-radius: 50%;
+  background: none;
+  color: var(--acento);
+}
+
+@media (max-width: 719px) {
+  .topo-menu {
+    order: 3;
+    width: 100%;
+  }
+}

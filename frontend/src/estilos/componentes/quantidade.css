@@ -1,0 +1,27 @@
+.quantidade {
+  display: inline-flex;
+  align-items: center;
+  border: 1.5px solid var(--borda);
+  border-radius: 999px;
+}
+
+.quantidade button {
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  font-size: 24px;
+  line-height: 1;
+}
+
+.quantidade button:disabled {
+  opacity: 0.4;
+}
+
+.quantidade span {
+  min-width: 28px;
+  font-weight: 600;
+  text-align: center;
+}

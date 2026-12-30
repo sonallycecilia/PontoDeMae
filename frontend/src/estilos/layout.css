@@ -1,0 +1,39 @@
+.corrente {
+  height: 20px;
+  background: var(--corrente) repeat-x center / 20px 20px;
+}
+
+.bloco {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 64px 32px 104px;
+}
+
+.bloco-titulo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px 32px;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr));
+  gap: 48px 24px;
+}
+
+.duas-colunas {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 48px 64px;
+}
+
+.coluna-maior {
+  flex: 999 1 min(560px, 100%);
+  min-width: 0;
+}
